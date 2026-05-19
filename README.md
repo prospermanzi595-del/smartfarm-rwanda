@@ -15,3 +15,9 @@ SmartFarm Rwanda is a web project that helps farmers manage and monitor farming 
 
 ## How to run
 Open `index.html` in your browser.
+## 📁 Final result in GitHub
+smartfarm-rwanda/
+ ├── README.md
+ ├── index.html
+ ├── style.css
+ └── script.js
